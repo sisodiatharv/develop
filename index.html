@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>End Chronic Spine & Joint Pain — Same-Day Consultation | OrthoNow Bengaluru</title>
+<meta name="description" content="Sitting long hours at your desk? Get a same-day orthopaedic consultation at OrthoNow Bengaluru. Senior specialists, 15,000+ happy patients, 4.8★ Google rating. Book now.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="End Chronic Spine & Joint Pain — OrthoNow Bengaluru">
+<meta property="og:description" content="Same-day specialist consultation for desk-job warriors. 15,000+ happy patients. Book your free assessment today.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: hidden; }
+body { font-family: 'Inter', sans-serif; background: #010101; color: #fff; -webkit-font-smoothing: antialiased; }
+
+/* ======================== DESIGN TOKENS ======================== */
+:root {
+  --accent: #0D9488;
+  --accent-light: #14B8A6;
+  --accent-dark: #0F766E;
+  --accent-glow: rgba(13,148,136,0.35);
+  --cta: #F59E0B;
+  --cta-dark: #D97706;
+  --cta-glow: rgba(245,158,11,0.4);
+  --glass-bg: rgba(255,255,255,0.04);
+  --glass-border: rgba(255,255,255,0.08);
+  --glass-bg-hover: rgba(255,255,255,0.07);
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --text-dim: #64748B;
+  --success: #10B981;
+  --error: #EF4444;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}
+
+/* ======================== SCROLL VIDEO ======================== */
+#scroll-video-container {
+  position: fixed; inset: 0; z-index: -10;
+  background: #0a0a0a; top: -20%;
+}
+#scroll-video-container canvas,
+#scroll-video-container video {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+#scroll-video-container .overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.3) 40%, rgba(0,0,0,0.6) 100%);
+}
+
+/* ======================== PARTICLES ======================== */
+#particles-canvas {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 3;
+}
+
+/* ======================== NAV ======================== */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1rem 2.5rem;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--glass-border);
+}
+.nav-left { display: flex; align-items: center; gap: 2rem; }
+.logo {
+  font-weight: 800; font-size: 1.35rem; color: #fff;
+  letter-spacing: -0.03em; display: flex; align-items: center; gap: 0.5rem;
+}
+.logo svg { width: 28px; height: 28px; color: var(--accent-light); }
+.logo-accent { color: var(--accent-light); }
+.nav-links { display: flex; align-items: center; gap: 1.25rem; }
+.nav-links a {
+  font-size: 0.8rem; color: var(--text-muted); text-decoration: none;
+  transition: color 0.2s; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase;
+}
+.nav-links a:hover { color: #fff; }
+.nav-cta {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--accent); color: #fff;
+  padding: 0.6rem 1.5rem; border-radius: var(--radius-full);
+  font-size: 0.85rem; font-weight: 600;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+.nav-cta:hover { background: var(--accent-dark); transform: translateY(-1px); box-shadow: 0 4px 20px var(--accent-glow); }
+.nav-cta svg { width: 16px; height: 16px; }
+
+/* ======================== HERO ======================== */
+#hero {
+  position: relative; min-height: 100vh; width: 100%;
+  display: flex; flex-direction: column;
+}
+#hero .gradient-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 50%, rgba(0,0,0,0.3) 100%);
+}
+#hero .content {
+  position: relative; z-index: 10; flex: 1;
+  display: grid; grid-template-columns: 1fr; gap: 2.5rem;
+  align-items: center; padding: 7rem 2.5rem 4rem; max-width: 1200px; margin: 0 auto; width: 100%;
+}
+.hero-text { animation: fade-in-up 0.8s ease-out both; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: rgba(13,148,136,0.15); border: 1px solid rgba(13,148,136,0.3);
+  color: var(--accent-light); padding: 0.35rem 1rem;
+  border-radius: var(--radius-full); font-size: 0.8rem; font-weight: 600;
+  margin-bottom: 1.5rem; letter-spacing: 0.02em;
+}
+.hero-badge svg { width: 14px; height: 14px; }
+#hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.5rem); font-weight: 800;
+  line-height: 1.1; margin-bottom: 1.25rem; color: var(--text-primary);
+}
+#hero h1 .text-gradient {
+  background: linear-gradient(135deg, var(--accent-light), #5EEAD4);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.hero-subtitle {
+  font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7;
+  max-width: 500px; margin-bottom: 2rem;
+  animation: fade-in-up 0.8s ease-out 0.15s both;
+}
+.hero-stats {
+  display: flex; flex-wrap: wrap; gap: 2rem;
+  animation: fade-in-up 0.8s ease-out 0.3s both;
+}
+.hero-stat-number { font-size: 1.75rem; font-weight: 800; color: var(--accent-light); }
+.hero-stat-label { font-size: 0.75rem; color: var(--text-muted); font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; }
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======================== FORM CARD ======================== */
+.form-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3), 0 0 40px var(--accent-glow);
+  animation: fade-in-up 0.8s ease-out 0.4s both;
+  max-width: 420px; width: 100%;
+}
+.form-card-header { text-align: center; margin-bottom: 1.75rem; }
+.form-card-title { font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.35rem; }
+.form-card-subtitle { font-size: 0.8rem; color: var(--text-muted); }
+.form-card-subtitle .highlight { color: var(--success); font-weight: 600; }
+
+.form-group { margin-bottom: 1rem; }
+.form-label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.35rem; }
+.form-input, .form-select {
+  width: 100%; padding: 0.75rem 1rem;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px; color: #fff; font-family: 'Inter', sans-serif; font-size: 0.9rem;
+  outline: none; transition: border-color 0.2s, box-shadow 0.2s;
+  -webkit-appearance: none; appearance: none;
+}
+.form-input::placeholder { color: var(--text-dim); }
+.form-input:focus, .form-select:focus {
+  border-color: var(--accent); box-shadow: 0 0 0 3px rgba(13,148,136,0.2);
+}
+.form-input.error { border-color: var(--error); box-shadow: 0 0 0 3px rgba(239,68,68,0.15); }
+.form-error-msg { font-size: 0.7rem; color: var(--error); margin-top: 0.25rem; display: none; }
+.form-error-msg.visible { display: block; }
+
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 10px center;
+  background-size: 18px; padding-right: 40px; cursor: pointer;
+}
+.form-select option { background: #1a1a1a; color: #fff; }
+
+.phone-input-wrapper { display: flex; }
+.phone-prefix {
+  display: flex; align-items: center; padding: 0 0.85rem;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1);
+  border-right: none; border-radius: 8px 0 0 8px;
+  font-size: 0.8rem; font-weight: 600; color: var(--text-muted); white-space: nowrap;
+}
+.phone-input-wrapper .form-input { border-radius: 0 8px 8px 0; }
+
+.btn-submit {
+  width: 100%; padding: 0.85rem;
+  background: linear-gradient(135deg, var(--cta), var(--cta-dark));
+  color: #fff; border: none; border-radius: 8px;
+  font-family: 'Inter', sans-serif; font-size: 0.95rem; font-weight: 700;
+  cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  transition: transform 0.15s, box-shadow 0.2s;
+  margin-top: 1.25rem; position: relative; overflow: hidden;
+}
+.btn-submit::before {
+  content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  transition: left 0.5s;
+}
+.btn-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 24px var(--cta-glow); }
+.btn-submit:hover::before { left: 100%; }
+.btn-submit svg { width: 18px; height: 18px; }
+
+.form-disclaimer {
+  text-align: center; font-size: 0.7rem; color: var(--text-dim);
+  margin-top: 0.85rem; line-height: 1.5;
+}
+.form-disclaimer svg { width: 11px; height: 11px; display: inline; vertical-align: -1px; margin-right: 2px; }
+
+/* Success state */
+.form-success {
+  display: none; text-align: center; padding: 2.5rem 1rem;
+}
+.form-success.visible { display: block; animation: fade-in-up 0.4s ease-out; }
+.success-icon {
+  width: 60px; height: 60px; margin: 0 auto 1.25rem;
+  background: linear-gradient(135deg, var(--success), #059669);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  animation: scale-in 0.4s cubic-bezier(0.34,1.56,0.64,1);
+}
+@keyframes scale-in { from { transform: scale(0); } to { transform: scale(1); } }
+.success-icon svg { width: 28px; height: 28px; color: white; }
+.form-success h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; }
+.form-success p { color: var(--text-muted); font-size: 0.85rem; max-width: 300px; margin: 0 auto; }
+
+/* Bounce arrow */
+.bounce-arrow {
+  position: relative; z-index: 10; display: flex; justify-content: center;
+  padding-bottom: 2rem;
+}
+.bounce-arrow svg { width: 1.5rem; height: 1.5rem; color: var(--text-dim); animation: bounce 1.5s ease-in-out infinite; }
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
+
+/* ======================== FIXED CARDS ======================== */
+#fixed-cards {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 4;
+  padding: 2.5rem; opacity: 0; pointer-events: none;
+}
+#fixed-cards .grid {
+  max-width: 72rem; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem;
+}
+.feature-card {
+  background: var(--glass-bg); border: 1px solid var(--glass-border);
+  border-radius: var(--radius); padding: 1.5rem;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  transition: background 0.3s, border-color 0.3s, transform 0.3s;
+}
+.feature-card:hover { background: var(--glass-bg-hover); border-color: rgba(13,148,136,0.3); transform: translateY(-4px); }
+.feature-card-icon {
+  width: 40px; height: 40px; border-radius: 10px; margin-bottom: 1rem;
+  display: flex; align-items: center; justify-content: center;
+}
+.feature-card-icon svg { width: 20px; height: 20px; }
+.feature-card:nth-child(1) .feature-card-icon { background: rgba(239,68,68,0.12); color: #F87171; }
+.feature-card:nth-child(2) .feature-card-icon { background: rgba(245,158,11,0.12); color: #FBBF24; }
+.feature-card:nth-child(3) .feature-card-icon { background: rgba(59,130,246,0.12); color: #60A5FA; }
+.feature-card:nth-child(4) .feature-card-icon { background: rgba(139,92,246,0.12); color: #A78BFA; }
+.feature-card h3 { font-size: 1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem; }
+.feature-card p { color: var(--text-secondary); font-size: 0.8rem; line-height: 1.6; }
+
+/* ======================== SECTION: TESTIMONIALS ======================== */
+#section-testimonials {
+  position: relative; min-height: 100vh; display: flex; align-items: center;
+  justify-content: center; padding: 6rem 2.5rem;
+}
+#section-testimonials .inner {
+  position: relative; z-index: 10; width: 100%; max-width: 1100px;
+  opacity: 0; transform: translateY(32px); filter: blur(8px);
+  transition: opacity 1s ease-out, transform 1s ease-out, filter 1s ease-out;
+}
+#section-testimonials .inner.visible { opacity: 1; transform: translateY(0); filter: blur(0); }
+.testimonials-eyebrow {
+  font-size: 0.8rem; font-weight: 600; color: var(--accent-light);
+  text-transform: uppercase; letter-spacing: 0.08em; text-align: center; margin-bottom: 0.5rem;
+}
+.testimonials-title {
+  font-size: clamp(1.75rem, 4vw, 2.75rem); font-weight: 800;
+  text-align: center; margin-bottom: 3rem; color: var(--text-primary);
+}
+.testimonials-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem;
+}
+.testimonial-card {
+  background: var(--glass-bg); border: 1px solid var(--glass-border);
+  border-radius: var(--radius); padding: 1.5rem;
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  transition: border-color 0.3s, transform 0.3s;
+}
+.testimonial-card:hover { border-color: rgba(13,148,136,0.3); transform: translateY(-2px); }
+.testimonial-stars { display: flex; gap: 2px; margin-bottom: 0.75rem; }
+.testimonial-stars svg { width: 16px; height: 16px; fill: var(--cta); }
+.testimonial-text { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem; font-style: italic; }
+.testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+.testimonial-avatar {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.75rem; color: white;
+}
+.testimonial-name { font-size: 0.8rem; font-weight: 600; color: var(--text-primary); }
+.testimonial-role { font-size: 0.7rem; color: var(--text-muted); }
+
+/* ======================== SECTION: FINAL CTA ======================== */
+#section-cta {
+  position: relative; min-height: 60vh; display: flex; align-items: center;
+  justify-content: center; padding: 4rem 2.5rem; text-align: center;
+}
+#section-cta .inner {
+  position: relative; z-index: 10;
+  opacity: 0; transform: translateY(32px); filter: blur(8px);
+  transition: opacity 1s ease-out, transform 1s ease-out, filter 1s ease-out;
+}
+#section-cta .inner.visible { opacity: 1; transform: translateY(0); filter: blur(0); }
+#section-cta h2 {
+  font-size: clamp(1.75rem, 5vw, 3.5rem); font-weight: 800;
+  margin-bottom: 1rem; color: var(--text-primary);
+}
+#section-cta p { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+.btn-cta-final {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: linear-gradient(135deg, var(--cta), var(--cta-dark));
+  color: #fff; padding: 1rem 2.5rem; border-radius: var(--radius-full);
+  font-size: 1rem; font-weight: 700; text-decoration: none; border: none; cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+.btn-cta-final:hover { transform: translateY(-2px); box-shadow: 0 8px 30px var(--cta-glow); }
+.btn-cta-final svg { width: 18px; height: 18px; }
+
+/* ======================== FOOTER ======================== */
+.footer {
+  position: relative; z-index: 10; border-top: 1px solid var(--glass-border);
+  padding: 2rem 2.5rem; text-align: center;
+  background: rgba(0,0,0,0.5); backdrop-filter: blur(12px);
+}
+.footer p { font-size: 0.8rem; color: var(--text-dim); }
+.footer-links { display: flex; justify-content: center; gap: 1.5rem; margin-top: 0.75rem; flex-wrap: wrap; }
+.footer-links a { font-size: 0.75rem; color: var(--text-dim); text-decoration: none; transition: color 0.2s; }
+.footer-links a:hover { color: var(--accent-light); }
+
+/* ======================== WHATSAPP FAB ======================== */
+.whatsapp-fab {
+  position: fixed; bottom: 24px; right: 24px; z-index: 999;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #25D366; color: white;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+  transition: transform 0.15s, box-shadow 0.2s;
+  border: none; cursor: pointer; text-decoration: none;
+}
+.whatsapp-fab:hover { transform: scale(1.08); box-shadow: 0 6px 28px rgba(37,211,102,0.55); }
+.whatsapp-fab svg { width: 28px; height: 28px; }
+
+/* ======================== CONTENT WRAPPER ======================== */
+#content { position: relative; z-index: 2; }
+
+/* ======================== RESPONSIVE ======================== */
+@media (min-width: 768px) {
+  #hero .content {
+    grid-template-columns: 1fr 420px;
+    padding: 8rem 2.5rem 4rem;
+  }
+  .form-card { justify-self: end; }
+}
+@media (max-width: 767px) {
+  nav { padding: 0.85rem 1.25rem; }
+  .nav-links { display: none; }
+  #hero .content { padding: 6rem 1.25rem 3rem; gap: 2rem; }
+  .form-card { max-width: 100%; }
+  #fixed-cards .grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  #fixed-cards { padding: 1.25rem; }
+  .testimonials-grid { grid-template-columns: 1fr; gap: 1rem; }
+  #section-testimonials { padding: 4rem 1.25rem; }
+  #section-cta { padding: 3rem 1.25rem; }
+  .footer { padding: 1.5rem 1.25rem; }
+}
+@media (max-width: 480px) {
+  #fixed-cards .grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- Scroll Video Background -->
+<div id="scroll-video-container">
+  <canvas id="video-canvas"></canvas>
+  <video id="video-fallback" muted playsinline preload="auto" crossorigin="anonymous"
+    src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260616_212935_bbf608da-62d1-4f25-9be4-c346e4d09cc8.mp4"
+  ></video>
+  <div class="overlay"></div>
+</div>
+
+<!-- Particles -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- Fixed Feature Cards (reveal on scroll) -->
+<div id="fixed-cards">
+  <div class="grid">
+    <div class="feature-card">
+      <div class="feature-card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Chronic Back Pain</h3>
+      <p>Prolonged sitting compresses lumbar discs. Our specialists identify the root cause with advanced diagnostics — not just painkillers.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+      </div>
+      <h3>Neck & Shoulder Stiffness</h3>
+      <p>"Tech neck" from screens causes muscle spasms and cervical strain. Our physiotherapy delivers relief in as few as 3 sessions.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+      </div>
+      <h3>Knee Pain Under 40</h3>
+      <p>Sedentary lifestyles cause knee problems at younger ages. Early intervention prevents surgery down the road.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+      </div>
+      <h3>Don't Ignore It</h3>
+      <p>What starts as stiffness progresses to disc herniation or sciatica. 83% of our patients wish they'd come in sooner.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav role="navigation" aria-label="Main navigation">
+  <div class="nav-left">
+    <span class="logo">
+      <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M14 3C14 3 10.5 6.5 10.5 10C10.5 11.8 11.8 13.2 14 13.5C16.2 13.2 17.5 11.8 17.5 10C17.5 6.5 14 3 14 3Z" fill="currentColor" opacity="0.7"/>
+        <path d="M14 13.5C14 13.5 9.5 16.5 9.5 20C9.5 22.3 11.3 25 14 25C16.7 25 18.5 22.3 18.5 20C18.5 16.5 14 13.5 14 13.5Z" fill="currentColor"/>
+      </svg>
+      Ortho<span class="logo-accent">Now</span>
+    </span>
+    <div class="nav-links">
+      <a href="#why-orthonow">Why Us</a>
+      <a href="#testimonials-section">Stories</a>
+    </div>
+  </div>
+  <a href="tel:+911800XXXXXXX" class="nav-cta" id="navbar-call-btn">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    Call Now
+  </a>
+</nav>
+
+<!-- Main Content -->
+<div id="content">
+
+  <!-- ======================== HERO ======================== -->
+  <section id="hero">
+    <div class="gradient-overlay"></div>
+    <div class="content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+          4.8★ Google · 15,000+ Patients
+        </div>
+        <h1>
+          Sitting Long Hours<br>at Your Desk?<br>
+          <span class="text-gradient">End the Pain Today.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Get a same-day specialist consultation at OrthoNow Bengaluru. Walk in with pain, walk out with a personalized recovery plan — crafted by senior orthopaedic surgeons.
+        </p>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-number">15,000+</div>
+            <div class="hero-stat-label">Happy Patients</div>
+          </div>
+          <div>
+            <div class="hero-stat-number">9</div>
+            <div class="hero-stat-label">Clinics</div>
+          </div>
+          <div>
+            <div class="hero-stat-number">15+ Yrs</div>
+            <div class="hero-stat-label">Specialist Exp.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="form-card" id="consultation-form-card">
+        <div id="form-container">
+          <div class="form-card-header">
+            <h2 class="form-card-title">Book Your Free Assessment</h2>
+            <p class="form-card-subtitle">Slots filling fast — <span class="highlight">3 left today</span></p>
+          </div>
+          <form id="orthonow-consultation" novalidate>
+            <div class="form-group">
+              <label for="patient-name" class="form-label">Full Name</label>
+              <input type="text" id="patient-name" name="patient_name" class="form-input" placeholder="e.g. Rahul Mehta" required autocomplete="name">
+              <p class="form-error-msg" id="name-error">Please enter your name</p>
+            </div>
+            <div class="form-group">
+              <label for="patient-phone" class="form-label">Phone Number</label>
+              <div class="phone-input-wrapper">
+                <span class="phone-prefix">🇮🇳 +91</span>
+                <input type="tel" id="patient-phone" name="patient_phone" class="form-input" placeholder="98765 43210" required autocomplete="tel-national" inputmode="numeric" maxlength="14">
+              </div>
+              <p class="form-error-msg" id="phone-error">Enter a valid 10-digit number</p>
+            </div>
+            <div class="form-group">
+              <label for="preferred-clinic" class="form-label">Preferred Clinic</label>
+              <select id="preferred-clinic" name="preferred_clinic" class="form-select" required>
+                <option value="" disabled selected>Select a location</option>
+                <option value="Indiranagar">Indiranagar, Bengaluru</option>
+                <option value="Koramangala">Koramangala, Bengaluru</option>
+                <option value="Whitefield">Whitefield, Bengaluru</option>
+              </select>
+              <p class="form-error-msg" id="clinic-error">Please select a clinic</p>
+            </div>
+            <button type="submit" class="btn-submit" id="form-submit-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              Book Free Consultation
+            </button>
+          </form>
+          <p class="form-disclaimer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            100% secure. We'll call to confirm your appointment.
+          </p>
+        </div>
+        <div class="form-success" id="form-success">
+          <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <h3>You're All Set! 🎉</h3>
+          <p>Our coordinator will call within 30 minutes. Check WhatsApp for your booking confirmation.</p>
+        </div>
+      </div>
+    </div>
+    <div class="bounce-arrow">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+    </div>
+  </section>
+
+  <!-- Spacer for scroll video -->
+  <div style="height:150vh;" id="why-orthonow"></div>
+
+  <!-- Cards Trigger Zone -->
+  <div id="cards-trigger" style="height:200vh;"></div>
+
+  <!-- Spacer -->
+  <div style="height:80vh;"></div>
+
+  <!-- ======================== TESTIMONIALS ======================== -->
+  <section id="section-testimonials" id-anchor="testimonials-section">
+    <div class="inner" id="testimonials-inner">
+      <p class="testimonials-eyebrow">Patient Stories</p>
+      <h2 class="testimonials-title">Real People. Real Relief.</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"I'd been ignoring my back pain for 2 years. One visit to OrthoNow Indiranagar changed everything. The MRI showed two bulging discs. 6 weeks of physio later, I'm pain-free and back to my morning runs."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AS</div>
+            <div>
+              <p class="testimonial-name">Ananya Sharma</p>
+              <p class="testimonial-role">Product Manager · Bengaluru</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"My knee had been clicking for months. At 34, I was terrified of surgery. Dr. Venkatesh at Koramangala diagnosed early cartilage wear and started rehab. Three months — zero swelling, full mobility."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RK</div>
+            <div>
+              <p class="testimonial-name">Rajesh Kumar</p>
+              <p class="testimonial-role">Software Architect · Bengaluru</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+          </div>
+          <p class="testimonial-text">"As a startup founder, I couldn't afford downtime. OrthoNow Whitefield gave me a same-day consultation, X-ray, and clear plan — all in 90 minutes. My frozen shoulder is finally thawing."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PS</div>
+            <div>
+              <p class="testimonial-name">Priya Sundaram</p>
+              <p class="testimonial-role">Founder & CEO · Bengaluru</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spacer -->
+  <div style="height:30vh;"></div>
+
+  <!-- ======================== FINAL CTA ======================== -->
+  <section id="section-cta">
+    <div class="inner" id="cta-inner">
+      <h2>Don't Let Pain<br>Become Permanent.</h2>
+      <p>Every week you wait, the problem gets harder — and more expensive — to fix.</p>
+      <a href="#hero" class="btn-cta-final">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Book Free Consultation
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" role="contentinfo">
+    <p>&copy; 2026 OrthoNow Healthcare Pvt. Ltd. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </footer>
+</div>
+
+<!-- WhatsApp FAB -->
+<a href="https://wa.me/911800XXXXXXX?text=Hi%2C%20I%27d%20like%20to%20book%20an%20orthopaedic%20consultation"
+   class="whatsapp-fab whatsapp-cta" target="_blank" rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp" id="whatsapp-fab-btn">
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+// Initialize dataLayer
+window.dataLayer = window.dataLayer || [];
+
+(function() {
+  'use strict';
+
+  // ===================== SCROLL VIDEO =====================
+  var VIDEO_URL = 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260616_212935_bbf608da-62d1-4f25-9be4-c346e4d09cc8.mp4';
+  var canvas = document.getElementById('video-canvas');
+  var videoEl = document.getElementById('video-fallback');
+  var ctx = canvas.getContext('2d');
+  var frames = [];
+  var framesReady = false;
+  var lastFrameIndex = -1;
+  var videoSeeking = false;
+
+  function resizeCanvas() {
+    var dpr = Math.min(devicePixelRatio, 2);
+    var rect = canvas.getBoundingClientRect();
+    var w = Math.round(rect.width * dpr);
+    var h = Math.round(rect.height * dpr);
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w; canvas.height = h;
+    }
+    lastFrameIndex = -1;
+  }
+
+  async function extractFrames() {
+    try {
+      var response = await fetch(VIDEO_URL, { mode: 'cors' });
+      var blob = await response.blob();
+      var objectUrl = URL.createObjectURL(blob);
+      var video = document.createElement('video');
+      video.muted = true; video.playsInline = true;
+      video.crossOrigin = 'anonymous'; video.preload = 'auto';
+      video.src = objectUrl;
+
+      await new Promise(function(resolve, reject) {
+        video.onloadedmetadata = resolve;
+        video.onerror = reject;
+        setTimeout(reject, 15000);
+      });
+
+      var scale = Math.min(1, 1280 / video.videoWidth);
+      var scaledWidth = Math.round(video.videoWidth * scale);
+      var scaledHeight = Math.round(video.videoHeight * scale);
+      var frameCount = Math.max(30, Math.min(120, Math.round(video.duration * 24)));
+
+      for (var i = 0; i < frameCount; i++) {
+        var time = (i / (frameCount - 1)) * (video.duration - 0.05);
+        video.currentTime = time;
+        await new Promise(function(resolve, reject) {
+          var onSeeked = function() { video.removeEventListener('seeked', onSeeked); resolve(); };
+          video.addEventListener('seeked', onSeeked);
+          setTimeout(function() { video.removeEventListener('seeked', onSeeked); reject(); }, 3000);
+        });
+        var bitmap = await createImageBitmap(video, { resizeWidth: scaledWidth, resizeHeight: scaledHeight });
+        frames.push(bitmap);
+      }
+
+      if (frames.length > 0) {
+        framesReady = true;
+        canvas.style.visibility = 'visible';
+        videoEl.style.display = 'none';
+      }
+      URL.revokeObjectURL(objectUrl);
+    } catch(e) { /* fallback to video seeking */ }
+  }
+
+  function getScrollBounds() {
+    var vh = window.innerHeight;
+    return { start: vh * 0.5, end: document.documentElement.scrollHeight - vh };
+  }
+
+  function getProgress() {
+    var bounds = getScrollBounds();
+    var range = bounds.end - bounds.start;
+    if (range <= 0) return 0;
+    return Math.max(0, Math.min(1, (window.scrollY - bounds.start) / range));
+  }
+
+  function drawFrame(frame) {
+    var cw = canvas.width, ch = canvas.height;
+    var s = Math.max(cw / frame.width, ch / frame.height);
+    var dw = frame.width * s, dh = frame.height * s;
+    ctx.drawImage(frame, (cw - dw) / 2, (ch - dh) / 2, dw, dh);
+  }
+
+  function videoTick() {
+    var progress = getProgress();
+    if (framesReady && frames.length > 0) {
+      var idx = Math.round(progress * (frames.length - 1));
+      if (idx !== lastFrameIndex) {
+        lastFrameIndex = idx;
+        if (frames[idx]) drawFrame(frames[idx]);
+      }
+    } else if (videoEl.duration && isFinite(videoEl.duration) && videoEl.readyState >= 1) {
+      var target = progress * videoEl.duration;
+      if (!videoSeeking && Math.abs(videoEl.currentTime - target) > 0.001) {
+        videoSeeking = true;
+        videoEl.currentTime = target;
+      }
+    }
+    requestAnimationFrame(videoTick);
+  }
+
+  videoEl.addEventListener('seeked', function() { videoSeeking = false; });
+  videoEl.addEventListener('stalled', function() { videoSeeking = false; });
+  videoEl.addEventListener('loadeddata', function() { videoEl.currentTime = 0; });
+  canvas.style.visibility = 'hidden';
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+  requestAnimationFrame(videoTick);
+  extractFrames();
+
+  // ===================== PARTICLES =====================
+  var pCanvas = document.getElementById('particles-canvas');
+  var pCtx = pCanvas.getContext('2d');
+  var particles = [];
+
+  function resizeParticles() {
+    pCanvas.width = window.innerWidth;
+    pCanvas.height = window.innerHeight;
+    createParticles();
+  }
+
+  function createParticles() {
+    particles = [];
+    var count = Math.floor((pCanvas.width * pCanvas.height) / 15000);
+    for (var i = 0; i < count; i++) {
+      particles.push({
+        x: Math.random() * pCanvas.width,
+        y: Math.random() * pCanvas.height,
+        vx: (Math.random() - 0.5) * 0.25,
+        vy: (Math.random() - 0.5) * 0.25,
+        size: Math.random() * 1.2 + 0.3,
+        opacity: Math.random() * 0.5 + 0.15
+      });
+    }
+  }
+
+  function animateParticles() {
+    pCtx.clearRect(0, 0, pCanvas.width, pCanvas.height);
+    for (var i = 0; i < particles.length; i++) {
+      var p = particles[i];
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0) p.x = pCanvas.width;
+      if (p.x > pCanvas.width) p.x = 0;
+      if (p.y < 0) p.y = pCanvas.height;
+      if (p.y > pCanvas.height) p.y = 0;
+      pCtx.beginPath();
+      pCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+      pCtx.fillStyle = 'rgba(255,255,255,' + p.opacity + ')';
+      pCtx.fill();
+    }
+    requestAnimationFrame(animateParticles);
+  }
+
+  resizeParticles();
+  window.addEventListener('resize', resizeParticles);
+  animateParticles();
+
+  // ===================== HERO FADE =====================
+  function updateHeroOpacity() {
+    var fade = Math.max(0, 1 - window.scrollY / (window.innerHeight * 0.35));
+    document.getElementById('hero').style.opacity = fade;
+  }
+  window.addEventListener('scroll', updateHeroOpacity, { passive: true });
+
+  // ===================== FIXED CARDS =====================
+  var fixedCards = document.getElementById('fixed-cards');
+  var cardsGrid = fixedCards.querySelector('.grid');
+
+  function tickCards() {
+    var trigger = document.getElementById('cards-trigger');
+    var rect = trigger.getBoundingClientRect();
+    var triggerTop = rect.top + window.scrollY;
+    var triggerHeight = rect.height;
+    var scrollY = window.scrollY;
+    var vh = window.innerHeight;
+
+    var start = triggerTop - vh * 0.5;
+    var end = triggerTop + triggerHeight - vh * 0.3;
+    var range = end - start;
+
+    var progress = range > 0 ? (scrollY - start) / range : 0;
+    progress = Math.max(0, Math.min(1, progress));
+
+    var isActive = scrollY >= start - vh * 0.2 && scrollY <= end + vh * 0.3;
+    var fadeIn = Math.min(1, Math.max(0, (scrollY - (start - vh * 0.2)) / (vh * 0.2)));
+    var fadeOut = Math.min(1, Math.max(0, (end + vh * 0.3 - scrollY) / (vh * 0.3)));
+    var containerOpacity = isActive ? Math.min(fadeIn, fadeOut) : 0;
+
+    fixedCards.style.opacity = containerOpacity;
+    fixedCards.style.pointerEvents = containerOpacity > 0.1 ? 'auto' : 'none';
+
+    var isMobile = window.innerWidth < 768;
+    var revealPct = progress * 130;
+    if (isMobile) {
+      cardsGrid.style.maskImage = 'linear-gradient(to bottom, black ' + revealPct + '%, transparent ' + (revealPct + 20) + '%)';
+      cardsGrid.style.webkitMaskImage = 'linear-gradient(to bottom, black ' + revealPct + '%, transparent ' + (revealPct + 20) + '%)';
+    } else {
+      cardsGrid.style.maskImage = 'linear-gradient(to right, black ' + revealPct + '%, transparent ' + (revealPct + 15) + '%)';
+      cardsGrid.style.webkitMaskImage = 'linear-gradient(to right, black ' + revealPct + '%, transparent ' + (revealPct + 15) + '%)';
+    }
+
+    requestAnimationFrame(tickCards);
+  }
+  requestAnimationFrame(tickCards);
+
+  // ===================== INTERSECTION OBSERVERS =====================
+  var observerOptions = { threshold: 0.15 };
+
+  var testimonialsInner = document.getElementById('testimonials-inner');
+  var ctaInner = document.getElementById('cta-inner');
+
+  var observer1 = new IntersectionObserver(function(entries) {
+    if (entries[0].isIntersecting) {
+      testimonialsInner.classList.add('visible');
+      observer1.unobserve(testimonialsInner);
+    }
+  }, observerOptions);
+  observer1.observe(testimonialsInner);
+
+  var observer2 = new IntersectionObserver(function(entries) {
+    if (entries[0].isIntersecting) {
+      ctaInner.classList.add('visible');
+      observer2.unobserve(ctaInner);
+    }
+  }, observerOptions);
+  observer2.observe(ctaInner);
+
+  // ===================== FORM LOGIC & dataLayer =====================
+  var form = document.getElementById('orthonow-consultation');
+  var formContainer = document.getElementById('form-container');
+  var formSuccess = document.getElementById('form-success');
+  var nameInput = document.getElementById('patient-name');
+  var phoneInput = document.getElementById('patient-phone');
+  var clinicSelect = document.getElementById('preferred-clinic');
+  var nameError = document.getElementById('name-error');
+  var phoneError = document.getElementById('phone-error');
+  var clinicError = document.getElementById('clinic-error');
+
+  // Phone auto-format
+  phoneInput.addEventListener('input', function() {
+    var raw = this.value.replace(/\D/g, '');
+    if (raw.length > 10) raw = raw.substring(0, 10);
+    if (raw.length > 5) {
+      this.value = raw.substring(0, 5) + ' ' + raw.substring(5);
+    } else {
+      this.value = raw;
+    }
+  });
+
+  function validateName() {
+    var valid = nameInput.value.trim().length >= 2;
+    nameInput.classList.toggle('error', !valid);
+    nameError.classList.toggle('visible', !valid);
+    return valid;
+  }
+  function validatePhone() {
+    var digits = phoneInput.value.replace(/\D/g, '');
+    var valid = digits.length === 10;
+    phoneInput.classList.toggle('error', !valid);
+    phoneError.classList.toggle('visible', !valid);
+    return valid;
+  }
+  function validateClinic() {
+    var valid = clinicSelect.value !== '';
+    clinicSelect.classList.toggle('error', !valid);
+    clinicError.classList.toggle('visible', !valid);
+    return valid;
+  }
+
+  nameInput.addEventListener('input', function() { if (this.classList.contains('error')) validateName(); });
+  phoneInput.addEventListener('input', function() { if (this.classList.contains('error')) validatePhone(); });
+  clinicSelect.addEventListener('change', function() { if (this.classList.contains('error')) validateClinic(); });
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var ok = validateName() & validatePhone() & validateClinic();
+    if (!ok) return;
+
+    var rawPhone = phoneInput.value.replace(/\D/g, '');
+    var normalizedPhone = '+91' + rawPhone;
+    var urlParams = new URLSearchParams(window.location.search);
+    var gclid = urlParams.get('gclid') || '';
+
+    var eventData = {
+      event: 'consultation_form_submitted',
+      form_id: 'orthonow-consultation',
+      patient_name: nameInput.value.trim(),
+      patient_phone: normalizedPhone,
+      preferred_clinic: clinicSelect.value,
+      page_path: window.location.pathname,
+      timestamp: new Date().toISOString()
+    };
+    if (gclid) eventData.gclid = gclid;
+
+    window.dataLayer.push(eventData);
+    console.log('[OrthoNow] dataLayer push:', eventData);
+
+    formContainer.style.display = 'none';
+    formSuccess.classList.add('visible');
+    document.getElementById('consultation-form-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  // ===================== TRACKING =====================
+  document.getElementById('navbar-call-btn').addEventListener('click', function() {
+    window.dataLayer.push({
+      event: 'click_to_call',
+      click_text: this.textContent.trim(),
+      click_url: this.href,
+      page_path: window.location.pathname
+    });
+  });
+
+  document.getElementById('whatsapp-fab-btn').addEventListener('click', function() {
+    window.dataLayer.push({
+      event: 'whatsapp_click',
+      click_text: 'WhatsApp FAB',
+      click_url: this.href,
+      page_path: window.location.pathname
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
